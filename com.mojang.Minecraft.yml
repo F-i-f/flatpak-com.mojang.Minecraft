@@ -9,6 +9,7 @@ tags:
 finish-args:
   - --persist=.minecraft
   - --socket=x11
+  - --socket=wayland
   - --share=ipc
   - --device=dri
   - --socket=pulseaudio
@@ -46,6 +47,9 @@ modules:
         dest-filename: Minecraft.tar.gz
         url: https://launcher.mojang.com/download/Minecraft.tar.gz
         sha256: 695269281547bbbcf47fe74633027a0e4ddc13a61060c686a7217e85d314e45e
+        x-checker-data:
+          type: rotating-url
+          url: https://launcher.mojang.com/download/Minecraft.tar.gz
       - type: file
         path: minecraft
       - type: file
